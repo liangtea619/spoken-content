@@ -1,8 +1,128 @@
 {
-  "version": 2,
+  "version": 3,
   "updatedAt": "2026-12-13",
-  "note": "公开词源 · 第2期 · 新增语块20",
+  "note": "公开词源 · 第3期 · 新增语块20",
   "chunks": [
+    {
+      "cat": "旅行与问路",
+      "en": "The ticket will guarantee you free entry.",
+      "zh": "这张票可保证你免费入场。",
+      "ex": "The ticket will guarantee you free entry."
+    },
+    {
+      "cat": "旅行与问路",
+      "en": "She managed to procure a ticket for the concert.",
+      "zh": "她好不容易弄到一张音乐会入场券。",
+      "ex": "She managed to procure a ticket for the concert."
+    },
+    {
+      "cat": "旅行与问路",
+      "en": "We walked leisurely into the hotel.",
+      "zh": "我们从容地走进旅馆。",
+      "ex": "We walked leisurely into the hotel."
+    },
+    {
+      "cat": "旅行与问路",
+      "en": "The hotel was incredible.",
+      "zh": "这家旅馆棒极了。",
+      "ex": "The hotel was incredible."
+    },
+    {
+      "cat": "旅行与问路",
+      "en": "It was unquestionably a step in the right direction.",
+      "zh": "这无疑是朝正确方向迈出的一步。",
+      "ex": "It was unquestionably a step in the right direction."
+    },
+    {
+      "cat": "旅行与问路",
+      "en": "This won't solve the problem but it's a step in the right direction.",
+      "zh": "这虽不能解决问题，却是朝正确方向迈出的一步。",
+      "ex": "This won't solve the problem but it's a step in the right direction."
+    },
+    {
+      "cat": "表达观点 · 有立场不生硬",
+      "en": "Emma, I trust your opinion a great deal.",
+      "zh": "埃玛，我非常相信你的观点。",
+      "ex": "Emma, I trust your opinion a great deal."
+    },
+    {
+      "cat": "表达观点 · 有立场不生硬",
+      "en": "I respect Jack's opinion on most subjects.",
+      "zh": "在大多数事情上，我尊重杰克的意见。",
+      "ex": "I respect Jack's opinion on most subjects."
+    },
+    {
+      "cat": "表达观点 · 有立场不生硬",
+      "en": "My sole reason for coming here was to see you.",
+      "zh": "我到这儿唯一的原因就是来看你。",
+      "ex": "My sole reason for coming here was to see you."
+    },
+    {
+      "cat": "表达观点 · 有立场不生硬",
+      "en": "This result gives us all the more reason for optimism.",
+      "zh": "这个结果使我们更有理由保持乐观。",
+      "ex": "This result gives us all the more reason for optimism."
+    },
+    {
+      "cat": "表达观点 · 有立场不生硬",
+      "en": "The important thing is to keep trying.",
+      "zh": "重要的是要不断尝试。",
+      "ex": "The important thing is to keep trying."
+    },
+    {
+      "cat": "表达观点 · 有立场不生硬",
+      "en": "Diet and exercise are equally important.",
+      "zh": "饮食和锻炼同样重要。",
+      "ex": "Diet and exercise are equally important."
+    },
+    {
+      "cat": "表达观点 · 有立场不生硬",
+      "en": "We want the kids to have the best possible education.",
+      "zh": "我们想让孩子们接受尽可能最好的教育。",
+      "ex": "We want the kids to have the best possible education."
+    },
+    {
+      "cat": "表达观点 · 有立场不生硬",
+      "en": "What I really want is to live healthily for as long as possible.",
+      "zh": "我真正想要的是尽可能长久、健康地活着。",
+      "ex": "What I really want is to live healthily for as long as possible."
+    },
+    {
+      "cat": "回应与共情 · 接住对方的话",
+      "en": "Art has real meaning when it helps people to understand themselves.",
+      "zh": "当艺术有助于人们了解自身时，才有真正的价值。",
+      "ex": "Art has real meaning when it helps people to understand themselves."
+    },
+    {
+      "cat": "回应与共情 · 接住对方的话",
+      "en": "Do not be afraid to say you do not understand.",
+      "zh": "不要害怕说你不懂。",
+      "ex": "Do not be afraid to say you do not understand."
+    },
+    {
+      "cat": "回应与共情 · 接住对方的话",
+      "en": "I believe in education for its own sake.",
+      "zh": "我相信教育本身就是有价值的。",
+      "ex": "I believe in education for its own sake."
+    },
+    {
+      "cat": "回应与共情 · 接住对方的话",
+      "en": "I couldn't believe my eyes when she walked in.",
+      "zh": "她走进来时我简直不相信自己的眼睛。",
+      "ex": "I couldn't believe my eyes when she walked in."
+    },
+    {
+      "cat": "回应与共情 · 接住对方的话",
+      "en": "I'll sure remember this trip!",
+      "zh": "我绝不会忘记这次旅行！",
+      "ex": "I'll sure remember this trip!"
+    },
+    {
+      "cat": "回应与共情 · 接住对方的话",
+      "en": "I vividly remember the day we first met.",
+      "zh": "我对我们第一次相见的那天记忆犹新。",
+      "ex": "I vividly remember the day we first met."
+    },
     {
       "cat": "职场沟通",
       "en": "He's in love with his work.",
