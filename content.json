@@ -1,8 +1,122 @@
 {
-  "version": 3,
+  "version": 4,
   "updatedAt": "2026-12-13",
-  "note": "公开词源 · 第3期 · 新增语块20",
+  "note": "公开词源 · 第4期 · 新增语块19",
   "chunks": [
+    {
+      "cat": "衔接与推进 · 让对话往下走",
+      "en": "I suggest (that) we go out to eat.",
+      "zh": "我提议我们出去吃吧。",
+      "ex": "I suggest (that) we go out to eat."
+    },
+    {
+      "cat": "衔接与推进 · 让对话往下走",
+      "en": "Are you pressed for time? If not, I suggest we have lunch.",
+      "zh": "你时间紧吗？如果不紧的话，我建议我们一起吃午饭。",
+      "ex": "Are you pressed for time? If not, I suggest we have lunch."
+    },
+    {
+      "cat": "衔接与推进 · 让对话往下走",
+      "en": "The young hearts continue to fill me with courage.",
+      "zh": "年轻的心灵继续给我勇气。",
+      "ex": "The young hearts continue to fill me with courage."
+    },
+    {
+      "cat": "衔接与推进 · 让对话往下走",
+      "en": "Let's continue to build a better, more inclusive nation.",
+      "zh": "让我们继续建设一个更好、更具包容性的国家。",
+      "ex": "Let's continue to build a better, more inclusive nation."
+    },
+    {
+      "cat": "衔接与推进 · 让对话往下走",
+      "en": "It was a chance to start afresh.",
+      "zh": "这是个重新开始的机会。",
+      "ex": "It was a chance to start afresh."
+    },
+    {
+      "cat": "衔接与推进 · 让对话往下走",
+      "en": "Let's make an early start tomorrow.",
+      "zh": "咱们明天一早就出发吧。",
+      "ex": "Let's make an early start tomorrow."
+    },
+    {
+      "cat": "衔接与推进 · 让对话往下走",
+      "en": "She tried gamely to finish the race.",
+      "zh": "她试图顽强地去跑完比赛。",
+      "ex": "She tried gamely to finish the race."
+    },
+    {
+      "cat": "衔接与推进 · 让对话往下走",
+      "en": "With a bit of luck , we'll finish on time.",
+      "zh": "如果我们运气好，就能够准时完成。",
+      "ex": "With a bit of luck , we'll finish on time."
+    },
+    {
+      "cat": "运动与健康生活",
+      "en": "Regular exercise will improve blood circulation.",
+      "zh": "经常锻炼会促进血液循环。",
+      "ex": "Regular exercise will improve blood circulation."
+    },
+    {
+      "cat": "运动与健康生活",
+      "en": "She was radiant with health.",
+      "zh": "她身体健康，容光焕发。",
+      "ex": "She was radiant with health."
+    },
+    {
+      "cat": "运动与健康生活",
+      "en": "She radiates happiness and health.",
+      "zh": "她浑身洋溢着快乐与健康。",
+      "ex": "She radiates happiness and health."
+    },
+    {
+      "cat": "运动与健康生活",
+      "en": "She sang the baby to sleep.",
+      "zh": "她唱着歌把孩子哄睡了。",
+      "ex": "She sang the baby to sleep."
+    },
+    {
+      "cat": "运动与健康生活",
+      "en": "He fell into a deep dreamless sleep.",
+      "zh": "他酣然入睡，一夜无梦。",
+      "ex": "He fell into a deep dreamless sleep."
+    },
+    {
+      "cat": "学习与自我提升",
+      "en": "How did you learn to bake cakes?",
+      "zh": "你是怎么学会烤蛋糕的？",
+      "ex": "How did you learn to bake cakes?"
+    },
+    {
+      "cat": "学习与自我提升",
+      "en": "I'd like to learn a new language.",
+      "zh": "我想学习一门新的语言。",
+      "ex": "I'd like to learn a new language."
+    },
+    {
+      "cat": "学习与自我提升",
+      "en": "She's determined to put her new ideas into practice.",
+      "zh": "她决心要把自己的新想法付诸实践。",
+      "ex": "She's determined to put her new ideas into practice."
+    },
+    {
+      "cat": "学习与自我提升",
+      "en": "Skill comes only with practice, patience, and persistence.",
+      "zh": "只有通过练习、耐心和坚持不懈才能获得技能。",
+      "ex": "Skill comes only with practice, patience, and persistence."
+    },
+    {
+      "cat": "学习与自我提升",
+      "en": "It's never too late to improve your diet.",
+      "zh": "改善饮食什么时候都不嫌晚。",
+      "ex": "It's never too late to improve your diet."
+    },
+    {
+      "cat": "学习与自我提升",
+      "en": "His efforts to improve the situation are to be applauded.",
+      "zh": "他为改善状况所作的努力应该受到赞许。",
+      "ex": "His efforts to improve the situation are to be applauded."
+    },
     {
       "cat": "旅行与问路",
       "en": "The ticket will guarantee you free entry.",
