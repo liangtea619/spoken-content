@@ -1,8 +1,122 @@
 {
-  "version": 4,
+  "version": 5,
   "updatedAt": "2026-12-13",
-  "note": "公开词源 · 第4期 · 新增语块19",
+  "note": "公开词源 · 第5期 · 新增语块19",
   "chunks": [
+    {
+      "cat": "争取时间 · 别让嘴停下来",
+      "en": "The first question is a cinch.",
+      "zh": "第一个问题是小菜一碟。",
+      "ex": "The first question is a cinch."
+    },
+    {
+      "cat": "争取时间 · 别让嘴停下来",
+      "en": "His honesty has never been called into question.",
+      "zh": "他的诚实从未受到过怀疑。",
+      "ex": "His honesty has never been called into question."
+    },
+    {
+      "cat": "争取时间 · 别让嘴停下来",
+      "en": "Your answer is exactly right.",
+      "zh": "你的回答完全正确。",
+      "ex": "Your answer is exactly right."
+    },
+    {
+      "cat": "争取时间 · 别让嘴停下来",
+      "en": "He blurted out the answer without thinking.",
+      "zh": "他不假思索脱口说出了答案。",
+      "ex": "He blurted out the answer without thinking."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "Never make your students feel ignorant.",
+      "zh": "千万别让你的学生感到自己一无所知。",
+      "ex": "Never make your students feel ignorant."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "He spared no effort to make her happy again.",
+      "zh": "为使她重新快乐起来，他想尽了办法。",
+      "ex": "He spared no effort to make her happy again."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "Let's take the kids to the fair.",
+      "zh": "咱们带孩子们到游乐场吧。",
+      "ex": "Let's take the kids to the fair."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "Let me take your coat.",
+      "zh": "让我帮您拿外套吧。",
+      "ex": "Let me take your coat."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "I want to get the job on merit.",
+      "zh": "我要凭才能得到这份工作。",
+      "ex": "I want to get the job on merit."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "From here on, it can only get better.",
+      "zh": "从现在开始，情况只会变得更好。",
+      "ex": "From here on, it can only get better."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "She entreated him not to go.",
+      "zh": "她恳求他不要走。",
+      "ex": "She entreated him not to go."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "Her grandchildren keep her young.",
+      "zh": "她的孙子孙女让她保持年轻。",
+      "ex": "Her grandchildren keep her young."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "I work out regularly to keep fit.",
+      "zh": "我经常做运动以保持健康。",
+      "ex": "I work out regularly to keep fit."
+    },
+    {
+      "cat": "表达观点 · 有立场不生硬",
+      "en": "It takes courage to say what you think.",
+      "zh": "说出你的想法需要勇气。",
+      "ex": "It takes courage to say what you think."
+    },
+    {
+      "cat": "表达观点 · 有立场不生硬",
+      "en": "I think you've made the correct decision.",
+      "zh": "我认为你的决定是正确的。",
+      "ex": "I think you've made the correct decision."
+    },
+    {
+      "cat": "表达观点 · 有立场不生硬",
+      "en": "You know I'll always be there for you.",
+      "zh": "你知道我将永远在你左右。",
+      "ex": "You know I'll always be there for you."
+    },
+    {
+      "cat": "表达观点 · 有立场不生硬",
+      "en": "It's a comfort to know that she is safe.",
+      "zh": "知道她安然无恙是令人宽慰的事。",
+      "ex": "It's a comfort to know that she is safe."
+    },
+    {
+      "cat": "澄清与救场 · 说岔了也能拉回来",
+      "en": "Being alone doesn't mean being lonely.",
+      "zh": "独处并不意味着孤独。",
+      "ex": "Being alone doesn't mean being lonely."
+    },
+    {
+      "cat": "澄清与救场 · 说岔了也能拉回来",
+      "en": "Making your own decisions does not mean that you should ignore the suggestions of others.",
+      "zh": "自己做决定并不意味着你应该忽视别人的建议。",
+      "ex": "Making your own decisions does not mean that you should ignore the suggestions of others."
+    },
     {
       "cat": "衔接与推进 · 让对话往下走",
       "en": "I suggest (that) we go out to eat.",
