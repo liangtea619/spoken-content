@@ -1,8 +1,128 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-13",
-  "note": "内置内容",
+  "note": "公开词源 · 第2期 · 新增语块20",
   "chunks": [
+    {
+      "cat": "职场沟通",
+      "en": "He's in love with his work.",
+      "zh": "他热爱自己的工作。",
+      "ex": "He's in love with his work."
+    },
+    {
+      "cat": "职场沟通",
+      "en": "He's itching to get back to work.",
+      "zh": "他巴不得马上回去工作。",
+      "ex": "He's itching to get back to work."
+    },
+    {
+      "cat": "职场沟通",
+      "en": "This was no ordinary meeting.",
+      "zh": "这次会议非同小可。",
+      "ex": "This was no ordinary meeting."
+    },
+    {
+      "cat": "职场沟通",
+      "en": "The meeting ended on an upbeat note.",
+      "zh": "会议在乐观的气氛中结束。",
+      "ex": "The meeting ended on an upbeat note."
+    },
+    {
+      "cat": "职场沟通",
+      "en": "I prefer to work to a deadline.",
+      "zh": "我喜欢按规定的期限完成工作。",
+      "ex": "I prefer to work to a deadline."
+    },
+    {
+      "cat": "职场沟通",
+      "en": "They have extended the deadline by twenty-four hours.",
+      "zh": "他们已经将最后期限延长了24小时。",
+      "ex": "They have extended the deadline by twenty-four hours."
+    },
+    {
+      "cat": "职场沟通",
+      "en": "The jet arrived in Johannesburg two minutes ahead of schedule.",
+      "zh": "那架喷气式飞机比预定时间提前两分钟到达了约翰内斯堡。",
+      "ex": "The jet arrived in Johannesburg two minutes ahead of schedule."
+    },
+    {
+      "cat": "职场沟通",
+      "en": "Despite his hectic work schedule, Benny has rarely suffered poor health.",
+      "zh": "尽管工作安排很紧张，班尼却少有健康不佳的时候。",
+      "ex": "Despite his hectic work schedule, Benny has rarely suffered poor health."
+    },
+    {
+      "cat": "职场沟通",
+      "en": "They stuck by their decision.",
+      "zh": "他们决心已下，矢志不渝。",
+      "ex": "They stuck by their decision."
+    },
+    {
+      "cat": "职场沟通",
+      "en": "I warmly welcome this decision.",
+      "zh": "我热烈欢迎这一决定。",
+      "ex": "I warmly welcome this decision."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "The weather was very kind to us.",
+      "zh": "天气非常宜人。",
+      "ex": "The weather was very kind to us."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "The weather was marvellous.",
+      "zh": "天气棒极了。",
+      "ex": "The weather was marvellous."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "It's a brilliantly sunny morning.",
+      "zh": "这是个阳光灿烂的早晨。",
+      "ex": "It's a brilliantly sunny morning."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "It was a lovely midsummer morning.",
+      "zh": "这是一个美好的仲夏清晨。",
+      "ex": "It was a lovely midsummer morning."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "Let's go fishing this weekend.",
+      "zh": "咱们这个周末去钓鱼吧。",
+      "ex": "Let's go fishing this weekend."
+    },
+    {
+      "cat": "日常高频 · 张口就来的短句",
+      "en": "We had a brilliant weekend.",
+      "zh": "我们周末过得非常开心。",
+      "ex": "We had a brilliant weekend."
+    },
+    {
+      "cat": "旅行与问路",
+      "en": "We spent hours poring over travel brochures.",
+      "zh": "我们花了几个小时仔细研究旅游宣传册。",
+      "ex": "We spent hours poring over travel brochures."
+    },
+    {
+      "cat": "旅行与问路",
+      "en": "She wanted to travel to broaden her horizons.",
+      "zh": "她想旅行，以开阔眼界。",
+      "ex": "She wanted to travel to broaden her horizons."
+    },
+    {
+      "cat": "旅行与问路",
+      "en": "Will you meet me at the airport?",
+      "zh": "你到机场接我好吗？",
+      "ex": "Will you meet me at the airport?"
+    },
+    {
+      "cat": "旅行与问路",
+      "en": "My mother drove us to the airport.",
+      "zh": "我母亲开车把我们送到了机场。",
+      "ex": "My mother drove us to the airport."
+    },
     {
       "cat": "争取时间 · 别让嘴停下来",
       "en": "Let me think for a sec.",
