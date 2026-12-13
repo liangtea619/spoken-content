@@ -28,13 +28,9 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 生成新内容
+      - name: 抓取公开数据源生成新内容
         env:
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
-          LLM_MODEL: ${{ secrets.LLM_MODEL }}
-          NEW_CHUNKS: ${{ vars.NEW_CHUNKS || '8' }}
-          NEW_TOPICS: ${{ vars.NEW_TOPICS || '3' }}
+          WORDS_PER_RUN: ${{ vars.WORDS_PER_RUN || '10' }}
           CONTENT_FILE: content.json
         run: python scripts/generate_content.py
 

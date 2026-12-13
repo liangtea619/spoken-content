@@ -1,141 +1,99 @@
-# 口语训练台 · 自动内容更新（GitHub Actions）
+# 口语训练台 · 自动内容更新（GitHub Actions · 零费用版）
 
-让学习内容**每周自动生成、自动发布**，App 只需点「检查更新」就能拿到新内容，全程不用重新编译 APK。
+让学习内容**每周自动抓取、自动发布**，App 只需点「检查更新」就能拿到新内容。
+
+- ✅ **完全免费**：不花一分钱，不需要任何 API Key、不需要大模型
+- ✅ **无需编译**：App 从网址拉取，不用重新打包 APK
+- ✅ **中英对照**：从公开词典抓真实双语例句，直接成语块
 
 ```
-大模型 API ──生成──> content.json ──Pages发布──> 网址 ──App拉取──> 新内容
+公开词典源 ──抓取──> content.json ──Pages发布──> 网址 ──App拉取──> 新内容
         ▲                  ▲
    每周一自动跑        workflow 自动提交
 ```
 
-本目录可以直接整个拷进一个新仓库作为仓库根目录。
+仓库已建好：https://github.com/liangtea619/spoken-content
+内容源地址：**https://liangtea619.github.io/spoken-content/content.json**
 
 ---
+
+## 它是怎么工作的
+
+1. 仓库里内置了一份**高频口语词表**（40 个词，覆盖职场、旅行、日常、观点表达等场景）。
+2. 每周一，workflow 按版本号轮换抽取 10 个词，去**有道词典公开接口**抓它们的**中英对照例句**。
+3. 例句去重后插到内容包前面，`version` +1，自动提交回仓库。
+4. GitHub Pages 把 `content.json` 发布成公开网址，App 拉取即可。
+
+**数据源**（都是公开免费、无需注册）：
+- 主源：有道词典 `dict.youdao.com/jsonapi`（返回中英对照例句，质量高）
+- 兜底：`dictionaryapi.dev`（境外稳定的英文词典，有道不可用时使用）
+- 完全没有第三方依赖，只用 Python 标准库。
 
 ## 目录结构
 
 ```
-content-automation/            ← 把这个目录的内容作为新仓库的根目录
-├── content.json              ← 内容包（workflow 每周会改写它）
+content-automation/            ← 仓库根目录
+├── content.json              ← 内容包（workflow 每周改写它）
 ├── .github/workflows/
 │   └── update-content.yml    ← 定时 + 手动触发的 workflow
 └── scripts/
-    ├── generate_content.py    ← 生成脚本（零第三方依赖）
-    └── selftest.py            ← 本地自测（可选）
+    ├── generate_content.py    ← 抓取生成脚本（零依赖、零费用）
+    └── selftest.py            ← 自测脚本
 ```
 
-
-
 ---
 
-## 第一步：创建 GitHub 仓库
+## 日常使用（基本不用操作）
 
-1. 打开 <https://github.com/new>，登录你的账号。
-2. 填写仓库名，例如 `spoken-content`（记住这个名字，后面拼网址要用）。
-3. 选择 **Public**（公开）。因为 App 要直接访问 JSON，私有仓库需要鉴权，不适合。
-4. **不要**勾选 "Add a README file" 等任何初始化选项，先建一个空仓库。
-5. 点 **Create repository**。
+- **自动**：每周一北京时间 08:00 自动跑一次，你什么都不用做。
+- **手动**：想立刻更新，去仓库 **Actions** 页 → 选「每周更新口语训练内容」→ **Run workflow**。
+- **App 端**：隔段时间打开训练台 → 「内容更新」Tab → 填一次内容源地址 → 点「检查更新」。
 
-## 第二步：上传本目录的文件
+内容源地址（填一次即可）：
+```
+https://liangtea619.github.io/spoken-content/content.json
+```
 
-在新建的仓库页面选择 "upload files"，把 `content-automation/` 里的**全部内容**（包括隐藏的 `.github` 文件夹）上传到仓库根目录。
+## 调节更新量
 
-> 提示：如果看不到 `.github` 文件夹，用命令行更稳妥（在本目录执行）：
->
-> ```bash
-> git init
-> git add -A
-> git commit -m "init content"
-> git branch -M main
-> git remote add origin https://github.com/<你的用户名>/spoken-content.git
-> git push -u origin main
-> ```
->
-> 需要本机装了 Git 并登录过 GitHub。网页上传也行，但要确保 `.github` 目录一起传上去。
+在仓库 **Settings → Secrets and variables → Actions → Variables** 标签加一个变量：
 
-## 第三步：开启 GitHub Pages（把 JSON 变成网址）
+| 变量名 | 说明 | 默认 |
+| --- | --- | --- |
+| `WORDS_PER_RUN` | 每次抓取多少个词（每个词约 2 条例句） | `10` |
 
-1. 仓库页面顶部点 **Settings**。
-2. 左侧栏点 **Pages**。
-3. "Build and deployment" → Source 选 **Deploy from a branch**。
-4. Branch 选 **`main`**，目录选 **`/ (root)`**，点 **Save**。
-5. 等 1-2 分钟刷新，页面顶部会出现你的站点地址，形如：  
-   `https://<你的用户名>.github.io/spoken-content/`
-6. 那么内容地址就是：
-   ```
-   https://<你的用户名>.github.io/spoken-content/content.json
-   ```
-   浏览器打开它，能看到 JSON 原文就成功了。
+比如设成 `5` 则每周新增约 10 条语块，设成 `20` 则约 40 条。
 
-## 第四步：配置大模型 Key（Secret）
+想改词表？编辑 `scripts/generate_content.py` 顶部的 `WORD_BANK` 列表，格式是 `("单词", "分类")`。
 
-workflow 需要一个大模型 API Key 来生成内容，用小号、设额度上限更安全。
+想改更新时间？编辑 workflow 里的 `cron`（UTC 时间），例如每天北京时间 08:00 是 `0 0 * * *`。
 
-1. 仓库 **Settings → Secrets and variables → Actions**。
-2. 点 **New repository secret**，添加：
-   | Name           | Value         | 必填                  |
-   | -------------- | ------------- | ------------------- |
-   | `LLM_API_KEY`  | 你的大模型 API Key | ✅ 必填                |
-   | `LLM_BASE_URL` | 接口地址，见下表      | 选填，默认 DeepSeek      |
-   | `LLM_MODEL`    | 模型名，见下表       | 选填，默认 deepseek-chat |
-3. 常用服务商配置（都用 OpenAI 兼容接口，填对应两行即可）：
-   | 服务商                 | LLM_BASE_URL                                        | LLM_MODEL        |
-   | ------------------- | --------------------------------------------------- | ---------------- |
-   | **DeepSeek**（默认，便宜） | `https://api.deepseek.com/v1`                       | `deepseek-chat`  |
-   | 通义千问                | `https://dashscope.aliyuncs.com/compatible-mode/v1` | `qwen-plus`      |
-   | 月之暗面 Kimi           | `https://api.moonshot.cn/v1`                        | `moonshot-v1-8k` |
-   | OpenAI              | `https://api.openai.com/v1`                         | `gpt-4o-mini`    |
-   > 用 DeepSeek 的话，`LLM_BASE_URL` 和 `LLM_MODEL` 可以不填，脚本有默认值，只需加 `LLM_API_KEY` 一个 Secret。
-4. （可选）在 **Variables** 标签页加 `NEW_CHUNKS`（每次新增语块数，默认 8）、`NEW_TOPICS`（话题数，默认 3），控制每次生成量。
+## 本地测试
 
-## 第五步：先手动跑一次测试
+```bash
+cd scripts
+python selftest.py           # 离线逻辑自测（5 项）
+python selftest.py --online  # 加联网抓取测试
+python generate_content.py   # 需先设 CONTENT_FILE 指向一个 content.json 副本
+```
 
-1. 仓库顶部点 **Actions** 标签。
-2. 左侧选 **「每周更新口语训练内容」**。
-3. 右侧点 **Run workflow** → 选 `main` → **Run workflow**。
-4. 等几十秒到几分钟，点进去看日志。成功的话最后会显示：
-   ```
-   OK: 已写入 content.json  v1 -> v2  本周主题「...」 · 新增语块8 / 话题3 / 对话1
-   校验通过: v2, chunks=38, dialogues=5, topics=18
-   ```
-5. 回到仓库，刷新 `content.json`，会看到 `version` 变成 2、多了一批新语块。
-6. 等 1-2 分钟（Pages 更新有延迟），用浏览器打开第三步那个 `content.json` 网址，确认版本号已是 2。
+## 安全护栏
 
-## 第六步：App 里填上地址
-
-1. 打开口语训练台 App → **内容更新** Tab。
-2. 内容源地址填第三步得到的网址：  
-   `https://<你的用户名>.github.io/spoken-content/content.json`
-3. 点 **保存地址** → **检查更新**。
-4. 提示「已更新到 v2 · ...」即成功。打开语块库能看到新内容已插在最前面。
-5. 以后每周一 workflow 自动跑，你只要偶尔打开 App 点一下「检查更新」即可。
-
----
-
-## 工作机制说明
-
-- **触发**：每周一 00:00 UTC（北京时间周一 08:00）自动跑；也可随时手动触发。
-- **主题轮换**：内置 20 个焦点主题，按版本号轮换，每次生成侧重不同场景，避免内容重复。
-- **去重**：按英文句子 / 话题问题 / 对话标题归一化去重，生成重复内容时脚本会拒绝写入，不会产生无意义版本。
-- **安全护栏**：
-  - 生成失败、API 报错、JSON 非法 → 脚本非零退出，workflow 失败，**原 content.json 不会被破坏**。
-  - 合并后 `chunks / dialogues / topics` 任一为空 → 拒绝写入。
-  - 原子写入（临时文件 + `os.replace`），不会出现写一半的损坏文件。
-- **开销**：每周一次、每次约几百到几千 token，DeepSeek 下费用几乎可忽略（每月几分钱量级）。
+- 抓取失败 / 数据源异常 → 脚本非零退出，**不动原 content.json**。
+- 合并后 `chunks / dialogues / topics` 任一为空 → 拒绝写入。
+- 去重后无新内容 → 不产生空版本。
+- 原子写入（临时文件 + `os.replace`），不会出现写一半的损坏文件。
 
 ## 常见问题
 
-**Q：定时任务到点没跑？**  
-GitHub 对免费仓库的定时任务有几分钟队列延迟，属正常。另外，如果仓库 **60 天没有任何提交**，定时会被自动暂停，此时随便 push 一次或手动跑一次即可恢复。
+**Q：定时任务没跑？**
+GitHub 免费仓库的定时任务有几分钟队列延迟，正常。另外仓库 **60 天无提交**会暂停定时任务，手动跑一次或 push 一下即可恢复。
 
-**Q：手动跑成功，但 App 检查更新说「已是最新」？**  
-Pages 发布有 1-2 分钟缓存延迟。等一会儿，或强制刷新（App 里「强制刷新」忽略版本号）。
+**Q：App 说「已是最新」？**
+Pages 发布有 1-2 分钟缓存延迟，等一会儿或点「强制刷新」。
 
-**Q：API Key 会泄露吗？**  
-不会。Secret 在 GitHub 加密存储，日志里自动打码。建议给 Key 设消费上限，进一步降低风险。
+**Q：抓到的例句质量如何？**
+来自有道词典的真实语料库，都是完整地道句子，带中文翻译。每个词最多取 2 条，避免刷屏。
 
-**Q：想把更新频率改掉？**  
-编辑 `.github/workflows/update-content.yml` 里的 `cron`。语法是 `分 时 日 月 周`（UTC），例如每天北京时间 08:00 是 `0 0 * * *`。
-
-**Q：内容会无限增长吗？**  
-会缓慢增长（每周 +8 语块左右）。跑一年约 +400 条，JSON 仍然很小（几百 KB），App 完全无压力。想控制规模可以调小 `NEW_CHUNKS`，或在脚本里加裁剪逻辑。
+**Q：内容会无限增长吗？**
+会缓慢增长（每周约 +20 条）。跑一年约 +1000 条，JSON 几百 KB，App 无压力。想减速就调小 `WORDS_PER_RUN`。
