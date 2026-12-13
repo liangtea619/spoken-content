@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13",
+  "note": "内置内容",
+  "chunks": [
+    {
+      "cat": "争取时间 · 别让嘴停下来",
+      "en": "Let me think for a sec.",
+      "zh": "让我想一下。最常用的缓冲，比沉默好一百倍",
+      "ex": "Let me think for a sec… I'd say the biggest change is the commute."
+    },
+    {
+      "cat": "争取时间 · 别让嘴停下来",
+      "en": "That's a good question.",
+      "zh": "这问题挺好。先接住话，给自己两秒组织",
+      "ex": "That's a good question. I've never really thought about it, but…"
+    },
+    {
+      "cat": "争取时间 · 别让嘴停下来",
+      "en": "How can I put it…",
+      "zh": "我该怎么说呢……找词时的自然过渡",
+      "ex": "It's not that I dislike it — how can I put it — it's just a bit much for me."
+    },
+    {
+      "cat": "争取时间 · 别让嘴停下来",
+      "en": "Give me a moment.",
+      "zh": "稍等一下。直接、得体，比 um 好",
+      "ex": "Give me a moment, I'm trying to remember the name."
+    },
+    {
+      "cat": "争取时间 · 别让嘴停下来",
+      "en": "I've never really thought about it, but…",
+      "zh": "我没怎么想过，不过……遇到陌生话题的万能开场",
+      "ex": "I've never really thought about it, but I guess I'd go with the second one."
+    },
+    {
+      "cat": "澄清与救场 · 说岔了也能拉回来",
+      "en": "What I mean is…",
+      "zh": "我的意思是……发现对方没懂时立刻重说",
+      "ex": "It's not expensive — what I mean is, it's not worth the time."
+    },
+    {
+      "cat": "澄清与救场 · 说岔了也能拉回来",
+      "en": "Let me put it another way.",
+      "zh": "我换个说法。比重复原句更有效",
+      "ex": "Let me put it another way: I'd rather do it myself."
+    },
+    {
+      "cat": "澄清与救场 · 说岔了也能拉回来",
+      "en": "Sorry, I lost my train of thought.",
+      "zh": "抱歉，我一下想断片了。真实口语里很常见，不丢人",
+      "ex": "Sorry, I lost my train of thought. Where was I? Oh right, the deadline."
+    },
+    {
+      "cat": "澄清与救场 · 说岔了也能拉回来",
+      "en": "What I'm trying to say is…",
+      "zh": "我想说的是……把散掉的句子重新收拢",
+      "ex": "What I'm trying to say is, it works, just not for our team."
+    },
+    {
+      "cat": "澄清与救场 · 说岔了也能拉回来",
+      "en": "Does that make sense?",
+      "zh": "我说清楚了吗？把球交回给对方，避免自己硬撑",
+      "ex": "So we'd move it to Friday. Does that make sense?"
+    },
+    {
+      "cat": "观点框架 · 句子自动成形",
+      "en": "The way I see it, …",
+      "zh": "在我看来……一开口就有完整主句",
+      "ex": "The way I see it, the price isn't the real problem."
+    },
+    {
+      "cat": "观点框架 · 句子自动成形",
+      "en": "I'd say…",
+      "zh": "我会说……比 I think 更口语",
+      "ex": "I'd say it takes about an hour, maybe a bit more."
+    },
+    {
+      "cat": "观点框架 · 句子自动成形",
+      "en": "It depends on…",
+      "zh": "取决于……不想给绝对答案时的救命框",
+      "ex": "It depends on how much time you've got, honestly."
+    },
+    {
+      "cat": "观点框架 · 句子自动成形",
+      "en": "I'm not big on … , but…",
+      "zh": "我不太喜欢……不过……委婉表达偏好",
+      "ex": "I'm not big on early meetings, but this one actually helped."
+    },
+    {
+      "cat": "观点框架 · 句子自动成形",
+      "en": "For me, the main thing is…",
+      "zh": "对我来说最重要的是……抓重点收束",
+      "ex": "For me, the main thing is that it's easy to keep using."
+    },
+    {
+      "cat": "举例与展开 · 把短句连成长流",
+      "en": "Take … for example.",
+      "zh": "拿……来说。最省力的举例启动器",
+      "ex": "Take last week for example — we had to redo everything."
+    },
+    {
+      "cat": "举例与展开 · 把短句连成长流",
+      "en": "Like, the other day I…",
+      "zh": "就好比前几天我……讲亲身经历的自然起头",
+      "ex": "It's getting worse. Like, the other day I waited forty minutes."
+    },
+    {
+      "cat": "举例与展开 · 把短句连成长流",
+      "en": "On top of that, …",
+      "zh": "除此之外还……把两句并成一层递进",
+      "ex": "It's slow, and on top of that, nobody knows how to use it."
+    },
+    {
+      "cat": "举例与展开 · 把短句连成长流",
+      "en": "Which is why…",
+      "zh": "所以才……不用另起一句就能给结果",
+      "ex": "I only had an hour, which is why I kept it short."
+    },
+    {
+      "cat": "举例与展开 · 把短句连成长流",
+      "en": "It turned out that…",
+      "zh": "结果发现……讲故事的转折必备",
+      "ex": "I thought it'd be quick. It turned out that nobody had the file."
+    },
+    {
+      "cat": "互动接话 · 别把天聊死",
+      "en": "What about you?",
+      "zh": "你呢？最短、最有效的接话",
+      "ex": "I usually just walk there. What about you?"
+    },
+    {
+      "cat": "互动接话 · 别把天聊死",
+      "en": "How come?",
+      "zh": "怎么会？比 why 随意、更像聊天",
+      "ex": "They moved it to Monday. — Oh, how come?"
+    },
+    {
+      "cat": "互动接话 · 别把天聊死",
+      "en": "Wait, so you mean…?",
+      "zh": "等等，你是说……？确认 + 给对方继续说的机会",
+      "ex": "Wait, so you mean it's already been sent?"
+    },
+    {
+      "cat": "互动接话 · 别把天聊死",
+      "en": "That reminds me of…",
+      "zh": "这让我想起……自然地把话题接过来",
+      "ex": "That reminds me of my first week here — same feeling."
+    },
+    {
+      "cat": "互动接话 · 别把天聊死",
+      "en": "Tell me more.",
+      "zh": "多说说。鼓励对方，自己也能喘口气",
+      "ex": "You actually went? Tell me more."
+    },
+    {
+      "cat": "收尾与软化 · 听起来不生硬",
+      "en": "…if that makes sense.",
+      "zh": "……不知说明白没。句尾轻轻收，不把话说死",
+      "ex": "I'd rather keep it simple, if that makes sense."
+    },
+    {
+      "cat": "收尾与软化 · 听起来不生硬",
+      "en": "I could be wrong, though.",
+      "zh": "不过我可能记错了/说得不对。留余地，很地道",
+      "ex": "It's probably a budget thing. I could be wrong, though."
+    },
+    {
+      "cat": "收尾与软化 · 听起来不生硬",
+      "en": "Sort of. / More or less.",
+      "zh": "算是吧 / 差不多。不想展开时的自然应答",
+      "ex": "Do you like it? — Sort of. It takes some getting used to."
+    },
+    {
+      "cat": "收尾与软化 · 听起来不生硬",
+      "en": "Anyway, that's my take.",
+      "zh": "反正我就是这么看的。给长回答一个干脆的句号",
+      "ex": "Anyway, that's my take — what do you reckon?"
+    },
+    {
+      "cat": "收尾与软化 · 听起来不生硬",
+      "en": "I'm not sure I'd go that far.",
+      "zh": "我不至于那么说。婉转不同意，不伤和气",
+      "ex": "It's good, but I'm not sure I'd go that far."
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "周一早上 · 同事闲聊",
+      "scene": "Small talk before work · 学拖延语块与轻提问",
+      "lines": [
+        {
+          "sp": "A",
+          "en": "Morning! How was your weekend?",
+          "zh": "早！周末过得怎么样？"
+        },
+        {
+          "sp": "B",
+          "en": "Oh, pretty quiet, honestly. Yours?",
+          "zh": "挺安静的，说实话。你呢？"
+        },
+        {
+          "sp": "A",
+          "en": "Not bad. I finally got around to cleaning the balcony.",
+          "zh": "不错。我总算把阳台收拾了。"
+        },
+        {
+          "sp": "B",
+          "en": "Nice. I keep meaning to do mine, but, you know…",
+          "zh": "好啊。我一直想着也弄一下，不过你懂的……"
+        },
+        {
+          "sp": "A",
+          "en": "I know the feeling. So, did you catch the game last night?",
+          "zh": "我懂那种感觉。对了，昨晚比赛看了吗？"
+        },
+        {
+          "sp": "B",
+          "en": "I did, yeah. Let me think for a sec — the second half was way better.",
+          "zh": "看了。让我想一下——下半场好多了。"
+        },
+        {
+          "sp": "A",
+          "en": "Right? I wasn't expecting that at all.",
+          "zh": "是吧？完全没料到。"
+        },
+        {
+          "sp": "B",
+          "en": "Same here. Anyway, I'd better get to my desk.",
+          "zh": "我也是。行了，我得回工位了。"
+        },
+        {
+          "sp": "A",
+          "en": "Sure, catch you later.",
+          "zh": "好，回头聊。"
+        }
+      ]
+    },
+    {
+      "title": "咖啡店 · 征求推荐",
+      "scene": "Asking for a recommendation · 学观点框架与追问",
+      "lines": [
+        {
+          "sp": "A",
+          "en": "Hi, what would you recommend? I'm not big on anything too sweet.",
+          "zh": "你好，有什么推荐吗？我不太喜欢太甜的。"
+        },
+        {
+          "sp": "B",
+          "en": "Then I'd say go for the flat white. It's got a bit of a kick.",
+          "zh": "那我推荐馥芮白，味道比较冲一点。"
+        },
+        {
+          "sp": "A",
+          "en": "How come? Is it stronger than a latte?",
+          "zh": "怎么会？比拿铁浓吗？"
+        },
+        {
+          "sp": "B",
+          "en": "Sort of. Less milk, mostly. Which is why people order it in the morning.",
+          "zh": "算是吧，主要是奶少。所以大家早上都点它。"
+        },
+        {
+          "sp": "A",
+          "en": "Got it. Let me put it another way — I want something I can actually taste, not just milk.",
+          "zh": "明白了。我换个说法——我想要能喝出味道的，不只是奶。"
+        },
+        {
+          "sp": "B",
+          "en": "Then the flat white's your best bet. Want it hot or iced?",
+          "zh": "那馥芮白最合适。要热的还是冰的？"
+        },
+        {
+          "sp": "A",
+          "en": "Hot, please. Actually, make it a large.",
+          "zh": "热的，谢谢。算了，来大杯吧。"
+        }
+      ]
+    },
+    {
+      "title": "工作 · 说明进度出问题",
+      "scene": "Explaining a problem · 学叙事与展开",
+      "lines": [
+        {
+          "sp": "A",
+          "en": "Hey, quick update on the report — we're going to need another day.",
+          "zh": "嘿，报告简单同步一下——我们还需要一天。"
+        },
+        {
+          "sp": "B",
+          "en": "Oh? How come? I thought it was basically done.",
+          "zh": "哦？怎么会？我以为基本做完了。"
+        },
+        {
+          "sp": "A",
+          "en": "Well, it started when I asked for the latest numbers.",
+          "zh": "是这样，起因是我去要最新的数据。"
+        },
+        {
+          "sp": "B",
+          "en": "Right…",
+          "zh": "嗯……"
+        },
+        {
+          "sp": "A",
+          "en": "And it turned out that nobody had the updated file. On top of that, two of the charts were built on the old one.",
+          "zh": "结果发现没人有更新版文件。而且有两张图还是用旧数据做的。"
+        },
+        {
+          "sp": "B",
+          "en": "Sorry, so you mean we'd have to redo those charts?",
+          "zh": "等等，你是说得重做那几张图？"
+        },
+        {
+          "sp": "A",
+          "en": "Exactly. Which is why I'd rather take the extra day than send something wrong.",
+          "zh": "对。所以我宁愿多花一天，也不想交个错的。"
+        },
+        {
+          "sp": "B",
+          "en": "Fair enough. Keep me posted, if that makes sense.",
+          "zh": "有道理。有进展随时告诉我。"
+        }
+      ]
+    },
+    {
+      "title": "朋友 · 周末约计划",
+      "scene": "Making plans · 学接话、软化与收尾",
+      "lines": [
+        {
+          "sp": "A",
+          "en": "Any plans for Saturday? We were thinking of heading out of town.",
+          "zh": "周六有安排吗？我们想出城走走。"
+        },
+        {
+          "sp": "B",
+          "en": "Oh, that sounds good. Whereabouts?",
+          "zh": "听着不错。大概去哪儿？"
+        },
+        {
+          "sp": "A",
+          "en": "Not sure yet. I'd say somewhere within an hour's drive.",
+          "zh": "还没定。我倾向开车一小时以内的地方。"
+        },
+        {
+          "sp": "B",
+          "en": "I'm in. Though — how can I put it — I can't leave before eleven.",
+          "zh": "算我一个。不过——怎么说呢——我十一点前走不了。"
+        },
+        {
+          "sp": "A",
+          "en": "That's fine, we weren't planning an early start anyway.",
+          "zh": "没事，我们本来也没打算早出发。"
+        },
+        {
+          "sp": "B",
+          "en": "That reminds me of last time — we didn't get going till noon and still had a great day.",
+          "zh": "这让我想起上次——我们中午才动身，照样玩得挺好。"
+        },
+        {
+          "sp": "A",
+          "en": "True. I could be wrong, though, but the weather looks decent.",
+          "zh": "也是。我可能说不准，不过天气看着还行。"
+        },
+        {
+          "sp": "B",
+          "en": "Anyway, count me in. Just send me the details later.",
+          "zh": "反正算我一个，晚点把细节发我就行。"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "lv": 1,
+      "q": "What did you do yesterday, from morning to night?",
+      "h": "流水账即可，重点是不中断。可用：Then… / After that… / It turned out that…"
+    },
+    {
+      "lv": 1,
+      "q": "Describe the place you spend most of your day in.",
+      "h": "练空间与细节。可用：On top of that… / The main thing is…"
+    },
+    {
+      "lv": 1,
+      "q": "What's one thing you eat almost every week?",
+      "h": "练简单偏好。可用：I'm not big on… / I'd say… / Sort of."
+    },
+    {
+      "lv": 1,
+      "q": "Talk about the weather where you live recently.",
+      "h": "最安全的热身题，允许说得无聊，只求 60 秒不停。"
+    },
+    {
+      "lv": 1,
+      "q": "What's your usual routine right after you get home?",
+      "h": "练顺序表达。可用：The first thing I do is… / Once I've…"
+    },
+    {
+      "lv": 2,
+      "q": "Tell me about a time something took much longer than expected.",
+      "h": "练叙事四段：It started when… → Then… → It turned out that… → I ended up…"
+    },
+    {
+      "lv": 2,
+      "q": "Explain how you learned to do something you're now good at.",
+      "h": "练过程说明。可用：The way I see it… / Take … for example."
+    },
+    {
+      "lv": 2,
+      "q": "Describe a small problem you had to fix recently, step by step.",
+      "h": "练因果与递进。可用：Which is why… / On top of that…"
+    },
+    {
+      "lv": 2,
+      "q": "Talk about a decision you changed your mind about.",
+      "h": "练转折。可用：I used to think… / What changed was…"
+    },
+    {
+      "lv": 2,
+      "q": "Explain a rule or habit in your family / team that outsiders might find odd.",
+      "h": "练解释与举例。可用：Let me put it another way… / Like, the other day…"
+    },
+    {
+      "lv": 3,
+      "q": "Do you think it's better to plan a trip in detail or leave it open? Why?",
+      "h": "练立场→理由→例子→留口子：The way I see it… / Take … for example. / I could be wrong, though."
+    },
+    {
+      "lv": 3,
+      "q": "Some people say remote work makes teams less connected. What's your take?",
+      "h": "练婉转不同意：I'm not sure I'd go that far. / It depends on…"
+    },
+    {
+      "lv": 3,
+      "q": "Is it worth learning something you'll probably never use?",
+      "h": "练抽象观点展开，逼自己举例撑住。"
+    },
+    {
+      "lv": 3,
+      "q": "What's a small change that made your daily life noticeably better?",
+      "h": "练具体化，避免空泛形容词。"
+    },
+    {
+      "lv": 3,
+      "q": "Should people be honest even when it makes things awkward?",
+      "h": "练分寸感与软化：…if that makes sense. / I could be wrong, though."
+    }
+  ],
+  "phases": [
+    {
+      "title": "阶段一 · 不再卡壳",
+      "weeks": "第 1–4 周",
+      "goal": "能连续说满 60 秒不冷场，靠语块撑过所有想不起来的瞬间。",
+      "items": [
+        "W1–2 吃透「争取时间」「澄清救场」两类共 12 条语块，做到脱口而出",
+        "W3 加「观点框架」，每天用 3 个框架各说一句自己真实的看法",
+        "W4 每天一段影子跟读 + 3 轮 60 秒独白，录一次音听自己的停顿点"
+      ],
+      "check": "验收：随机给一个日常话题，能不中断讲 60 秒，允许内容简单、允许用拖延语块"
+    },
+    {
+      "title": "阶段二 · 句子成形",
+      "weeks": "第 5–8 周",
+      "goal": "能把一件事讲清楚（背景 → 经过 → 结果 → 感受），不再是一串零散短句。",
+      "items": [
+        "W5–6 「举例与展开」语块 + 连接词（so, but, which is why, on top of that），练把两句并成一句长流",
+        "W6 起启用替换练习：同一框架换 5 组关键词，练到不用想",
+        "W7 引入 4/3/2 复述：同一内容 4 分钟 → 3 分钟 → 2 分钟各讲一遍",
+        "W8 叙事模板：It started when… → Then… → Turns out… → I ended up…"
+      ],
+      "check": "验收：2 分钟讲清一件亲身经历，有起因、转折和结论，不靠中文打腹稿"
+    },
+    {
+      "title": "阶段三 · 聊得自然",
+      "weeks": "第 9–12 周",
+      "goal": "能接住对方话题、追问、表达犹豫和分寸感，听起来不像在背答案。",
+      "items": [
+        "W9–10 「互动接话」+「收尾与软化」，练追问、附和、婉转不同意",
+        "W10 起练弱读与句重音：跟读稿调到 1.1x，重点模仿虚词被吞掉的地方",
+        "W11 观点展开三段式：立场 → 理由 → 例子 → 留个口子（I could be wrong, though.）",
+        "W12 找真人/AI 陪练连聊 8–10 分钟，全程不切回中文"
+      ],
+      "check": "验收：10 分钟自由对话，卡壳时能自然绕过去，不需要对方放慢或重复"
+    }
+  ],
+  "pronTips": [
+    {
+      "title": "实词重读、虚词弱化",
+      "body": "I want to go to the store. 中 to / the 几乎带过，整句只需 3 个重音点。"
+    },
+    {
+      "title": "按意群停顿，不逐词读",
+      "body": "The way I see it, / it depends on / how much time you've got. 三个意群，停顿在斜线处。"
+    },
+    {
+      "title": "常见弱读要认得",
+      "body": "want to → wanna，going to → gonna，kind of → kinda，get out of → get outta，don't know → dunno。认知优先，不必强行用。"
+    },
+    {
+      "title": "句尾语调",
+      "body": "陈述句降、一般疑问句升、列举时前面升最后降、反问可先降后升表示保留。"
+    },
+    {
+      "title": "词尾辅音别吞",
+      "body": "worked / asked / next / world 的尾音轻但要到位，中文习惯容易整块丢掉。"
+    },
+    {
+      "title": "连读",
+      "body": "辅音结尾 + 元音开头自然搭上：pick it up → pi-ki-tup，an hour → a-nour，not at all → no-ta-tall。"
+    },
+    {
+      "title": "单音只补三个",
+      "body": "/θ/（舌尖轻触上齿，别发成 s）、/v/（上齿咬下唇，别发成 w）、/r/（舌后卷但不碰上颚）。其余靠跟读整体带。"
+    }
+  ],
+  "shadowSteps": [
+    "① 0.8x 慢速听一遍，只标出重音词和停顿处",
+    "② 逐句暂停跟读，一句一次，模仿到语调接近",
+    "③ 0.95x 整段连播，晚半秒同步跟，不停、不回退",
+    "④ 1.1x 再来一遍，此时会觉得常速变慢了 —— 这说明节奏建立起来了",
+    "⑤ 录音回听，只找「哪里停顿得不像原句」，不改单词发音"
+  ]
+}
