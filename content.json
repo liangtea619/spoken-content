@@ -1,8 +1,26 @@
 {
-  "version": 5,
-  "updatedAt": "2026-12-13",
-  "note": "公开词源 · 第5期 · 新增语块19",
+  "version": 6,
+  "updatedAt": "2026-12-14",
+  "note": "公开词源 · 第6期 · 新增语块3",
   "chunks": [
+    {
+      "cat": "澄清与救场 · 说岔了也能拉回来",
+      "en": "Could you say it again, please?",
+      "zh": "请再说一遍好吗？",
+      "ex": "Could you say it again, please?"
+    },
+    {
+      "cat": "澄清与救场 · 说岔了也能拉回来",
+      "en": "She was bursting to tell him the good news.",
+      "zh": "她急不可待要把好消息告诉他。",
+      "ex": "She was bursting to tell him the good news."
+    },
+    {
+      "cat": "澄清与救场 · 说岔了也能拉回来",
+      "en": "She promised faithfully not to tell anyone my secret.",
+      "zh": "她保证恪守诺言，不把我的秘密告诉任何人。",
+      "ex": "She promised faithfully not to tell anyone my secret."
+    },
     {
       "cat": "争取时间 · 别让嘴停下来",
       "en": "The first question is a cinch.",
